@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitrine Viral - Vortek PRO</title>
+    <meta name="description" content="Transforme seguidores em compradores com a Vitrine Viral da Vortek. O fim do link na bio tradicional.">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <script src="https://ivhdtulsakukuuobkfhd.supabase.co/storage/v1/object/public/scripts/v-pixel.js" data-id="ef65474a-fd68-426e-81a6-f8ed429ebd9e" async></script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: { slate: { 850: '#151f32' } },
+                    boxShadow: {
+                        'glow-indigo': '0 0 40px -10px rgba(79, 70, 229, 0.5)',
+                        'glow-emerald': '0 0 40px -10px rgba(16, 185, 129, 0.5)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .animate-text-gradient {
+            background-size: 200% auto;
+            animation: textShine 4s ease-in-out infinite alternate;
+        }
+        @keyframes textShine {
+            to { background-position: 200%; }
+        }
+        .faq-content {
+            transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out;
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+        }
+        .faq-content.open { opacity: 1; }
+        [x-cloak] { display: none !important; }
+        
+        /* Animação do Modal */
+        #leadModal .modal-box {
+            transform: scale(0.95);
+            opacity: 0;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        #leadModal.active-modal .modal-box {
+            transform: scale(1);
+            opacity: 1;
+        }
+    </style>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="min-h-screen bg-slate-50 font-sans text-slate-900 selection:bg-indigo-500/20 selection:text-indigo-900 overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-lg border-b border-slate-200/50 supports-[backdrop-filter]:bg-white/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2 sm:gap-3 group cursor-pointer" onclick="window.scrollTo(0,0)">
+                <div class="w-8 h-8 sm:w-10 sm:h-10 bg-gradient-to-tr from-indigo-600 to-indigo-500 rounded-lg sm:rounded-xl flex items-center justify-center shadow-lg shadow-indigo-500/20 transition-transform group-hover:scale-105">
+                    <i data-lucide="shopping-bag" class="text-white w-4 h-4 sm:w-5 sm:h-5"></i>
+                </div>
+                <span class="font-black text-xl sm:text-2xl tracking-tighter text-slate-900">VORTEK<span class="text-indigo-600">.</span></span>
+            </div>
+            
+            <div onclick="openLeadModal(event)" class="cursor-pointer flex bg-slate-900 hover:bg-indigo-600 text-white px-4 py-2 sm:px-6 sm:py-2.5 rounded-full font-bold text-xs sm:text-sm transition-all duration-300 items-center gap-2 shadow-md hover:shadow-indigo-500/30 hover:-translate-y-0.5">
+                <span class="hidden sm:inline">Liberar Meu Acesso</span>
+                <span class="sm:hidden">Liberar Acesso</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 sm:w-4 sm:h-4"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-28 md:pt-40 pb-12 md:pb-20 px-4 sm:px-6 relative overflow-hidden">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-indigo-600/20 rounded-full blur-[120px] -z-10 opacity-60 pointer-events-none"></div>
+        <div class="absolute top-40 right-0 w-[600px] h-[600px] bg-cyan-500/20 rounded-full blur-[100px] -z-10 opacity-50 pointer-events-none"></div>
+
+        <div class="max-w-5xl mx-auto text-center relative z-10">
+            <div class="inline-flex items-center gap-2 bg-white/80 backdrop-blur border border-indigo-100 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full mb-6 sm:mb-8 shadow-sm">
+                <span class="flex h-2 w-2 relative">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-indigo-500"></span>
+                </span>
+                <span class="text-indigo-700 text-[10px] sm:text-xs font-bold tracking-wide uppercase">A Nova Era das Vendas no Instagram</span>
+            </div>
+            
+            <h1 class="text-4xl sm:text-6xl md:text-8xl font-black text-slate-900 tracking-tight leading-[1.1] mb-6 sm:mb-8">
+                Transforme Seguidores em <br class="hidden md:block"> <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 via-indigo-500 to-cyan-500 animate-text-gradient">Compradores Imediatos.</span>
+            </h1>
+            
+            <p class="text-base sm:text-lg md:text-2xl text-slate-600 mb-8 sm:mb-12 max-w-3xl mx-auto leading-relaxed font-medium px-2">
+                Pare de perder vendas com o Link da Bio tradicional. Crie uma <span class="text-indigo-600 font-bold">Vitrine Imersiva</span> que vende 24h por dia, com cupons virais e checkout em 1 clique.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-5">
+                <div onclick="openLeadModal(event)" class="cursor-pointer group w-full sm:w-auto bg-gradient-to-r from-indigo-600 to-indigo-500 hover:from-indigo-700 hover:to-indigo-600 text-white px-8 sm:px-10 py-4 sm:py-5 rounded-xl sm:rounded-2xl font-bold text-base sm:text-lg transition-all duration-300 shadow-xl shadow-indigo-600/30 hover:shadow-indigo-600/50 hover:-translate-y-1 flex items-center justify-center gap-3 relative overflow-hidden">
+                    <span class="relative z-10">Criar Minha Vitrine Agora</span>
+                    <i data-lucide="arrow-right" class="w-5 h-5 transition-transform group-hover:translate-x-1 relative z-10"></i>
+                </div>
+                <div class="flex items-center gap-2 text-slate-500 font-medium text-xs sm:text-sm mt-2 sm:mt-0">
+                    <i data-lucide="clock" class="w-4 h-4 text-indigo-500"></i>
+                    Configuração em 2 minutos
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="px-4 sm:px-6 pb-20 md:pb-32 -mt-6 md:-mt-12 relative z-20">
+        <div class="max-w-6xl mx-auto relative">
+            <div class="absolute inset-0 bg-gradient-to-t from-indigo-500/30 via-indigo-500/5 to-transparent -mx-4 md:-mx-20 top-10 md:top-20 rounded-[2rem] md:rounded-[4rem] -z-10 blur-[60px] md:blur-[100px] opacity-70"></div>
+            
+            <div class="bg-white/80 backdrop-blur-xl p-6 md:p-10 rounded-[1.5rem] md:rounded-[2.5rem] shadow-2xl shadow-slate-200/60 border border-white/50 relative overflow-hidden ring-1 ring-slate-900/5">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-6 md:mb-8 border-b border-slate-200/60 pb-5 md:pb-6 gap-4">
+                    <div class="flex items-center gap-3 md:gap-4">
+                        <div class="w-12 h-12 md:w-14 md:h-14 bg-indigo-100 rounded-full flex items-center justify-center border-4 border-white shadow-sm shrink-0">
+                            <span class="text-indigo-600 font-black text-lg md:text-xl">L</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl md:text-2xl font-bold text-slate-900 leading-tight">Queima de Estoque</h3>
+                            <p class="text-xs md:text-sm text-slate-500 font-medium flex items-center gap-1 md:gap-2 mt-0.5">
+                                <i data-lucide="store" class="w-3 h-3 md:w-4 md:h-4"></i> Sua Loja Oficial • 12 produtos
+                            </p>
+                        </div>
+                    </div>
+                    <div class="bg-indigo-50/80 px-4 py-2 md:px-5 md:py-2.5 rounded-full border border-indigo-100/50 backdrop-blur flex items-center gap-2 self-start sm:self-auto shrink-0">
+                        <span class="relative flex h-2 w-2 md:h-2.5 md:w-2.5">
+                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
+                          <span class="relative inline-flex rounded-full h-2 w-2 md:h-2.5 md:w-2.5 bg-indigo-500"></span>
+                        </span>
+                        <span class="text-indigo-700 font-bold text-xs md:text-sm">ONLINE</span>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4 mb-6 md:mb-8">
+                    <div class="bg-white rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center border border-slate-100 shadow-sm">
+                        <i data-lucide="eye" class="w-5 h-5 md:w-6 md:h-6 mb-2 md:mb-3 text-slate-400"></i>
+                        <span class="text-2xl md:text-3xl font-black text-slate-900">4.892</span>
+                        <span class="text-[10px] md:text-xs font-bold text-slate-400 tracking-wider mt-1 uppercase">Views</span>
+                    </div>
+                    <div class="bg-white rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center border border-slate-100 shadow-sm">
+                        <i data-lucide="users" class="w-5 h-5 md:w-6 md:h-6 mb-2 md:mb-3 text-slate-400"></i>
+                        <span class="text-2xl md:text-3xl font-black text-slate-900">3.150</span>
+                        <span class="text-[10px] md:text-xs font-bold text-slate-400 tracking-wider mt-1 uppercase">Únicos</span>
+                    </div>
+                    <div class="bg-indigo-50/50 rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center border border-indigo-100 shadow-sm">
+                        <i data-lucide="share-2" class="w-5 h-5 md:w-6 md:h-6 mb-2 md:mb-3 text-indigo-600"></i>
+                        <span class="text-2xl md:text-3xl font-black text-indigo-700">1.204</span>
+                        <span class="text-[10px] md:text-xs font-bold text-indigo-500 tracking-wider mt-1 uppercase">Orgânico</span>
+                    </div>
+                    <div class="bg-emerald-50/50 rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center border border-emerald-100 shadow-sm">
+                        <i data-lucide="trending-up" class="w-5 h-5 md:w-6 md:h-6 mb-2 md:mb-3 text-emerald-600"></i>
+                        <span class="text-2xl md:text-3xl font-black text-emerald-700">14%</span>
+                        <span class="text-[10px] md:text-xs font-bold text-emerald-500 tracking-wider mt-1 uppercase">Conv.</span>
+                    </div>
+                </div>
+
+                <div class="bg-emerald-50 border-l-4 border-emerald-500 p-4 md:p-5 rounded-r-xl md:rounded-r-2xl flex items-start gap-2 md:gap-3">
+                    <i data-lucide="info" class="w-4 h-4 md:w-5 md:h-5 text-emerald-600 shrink-0 mt-0.5"></i>
+                    <p class="text-xs md:text-sm text-emerald-800 font-medium leading-relaxed">
+                        Resumo: Você teve <strong class="font-black text-emerald-900">3.150 visitantes únicos</strong>. Desses, <strong class="font-black text-emerald-900">1.204 (38%)</strong> chegaram organicamente através do Cupom Viral.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="problema" class="py-20 md:py-32 bg-slate-850 px-4 sm:px-6 text-white overflow-hidden relative">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full max-w-6xl bg-indigo-600/20 blur-[100px] md:blur-[150px] -z-10 rounded-full opacity-40 pointer-events-none"></div>
+        
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16 md:mb-24">
+                <h2 class="text-3xl sm:text-4xl md:text-6xl font-black mb-4 md:mb-6 tracking-tight">O Fim do "Link na Bio" inútil.</h2>
+                <p class="text-indigo-200/80 text-lg md:text-xl max-w-3xl mx-auto px-4">A evolução natural para quem quer parar de perder vendas no Instagram.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 md:gap-16 items-center">
+                <div class="bg-slate-800/30 backdrop-blur-md border border-slate-700/50 p-6 md:p-10 rounded-[2rem] md:rounded-[2.5rem]">
+                    <h3 class="text-red-400 font-bold text-xl md:text-2xl mb-6 md:mb-8 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-red-400/10 flex items-center justify-center text-sm ring-1 ring-red-400/30 shrink-0">✕</span>
+                        O Jeito Antigo
+                    </h3>
+                    <ul class="space-y-4 md:space-y-5">
+                        <li class="flex items-start gap-3 md:gap-4 text-slate-300 text-base md:text-lg"><span class="text-red-400 mt-1 opacity-60 shrink-0">•</span> Links feios de árvores gratuitas.</li>
+                        <li class="flex items-start gap-3 md:gap-4 text-slate-300 text-base md:text-lg"><span class="text-red-400 mt-1 opacity-60 shrink-0">•</span> Cliente precisa perguntar preço no direct.</li>
+                        <li class="flex items-start gap-3 md:gap-4 text-slate-300 text-base md:text-lg"><span class="text-red-400 mt-1 opacity-60 shrink-0">•</span> Sem fotos, sem detalhes, sem desejo.</li>
+                        <li class="flex items-start gap-3 md:gap-4 text-slate-300 text-base md:text-lg"><span class="text-red-400 mt-1 opacity-60 shrink-0">•</span> Zero controle de métricas e conversão.</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gradient-to-br from-indigo-600/90 to-indigo-900/90 p-6 md:p-10 rounded-[2rem] md:rounded-[2.5rem] shadow-2xl shadow-indigo-600/40 border border-indigo-400/50 relative backdrop-blur-xl md:scale-110 z-10 ring-1 ring-white/10 mt-8 md:mt-0">
+                    <div class="absolute -top-4 -right-4 md:-top-6 md:-right-6 bg-gradient-to-r from-cyan-400 to-indigo-400 p-[2px] rounded-full shadow-lg shadow-cyan-500/30">
+                        <div class="bg-slate-900 px-3 py-1 md:px-4 md:py-1.5 rounded-full">
+                            <span class="text-[10px] md:text-xs font-black text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-indigo-100 tracking-widest uppercase">Vortek PRO</span>
+                        </div>
+                    </div>
+                    <h3 class="text-white font-bold text-xl md:text-2xl mb-6 md:mb-8 flex items-center gap-3">
+                        <i data-lucide="check-circle-2" class="w-8 h-8 text-emerald-400 fill-emerald-400/20 shrink-0"></i>
+                        A Vitrine Viral
+                    </h3>
+                    <ul class="space-y-4 md:space-y-5">
+                        <li class="flex items-start gap-3 md:gap-4 text-white text-base md:text-lg font-medium"><span class="text-emerald-400 mt-1 shrink-0">✓</span> Catálogo visual com até 6 fotos por produto.</li>
+                        <li class="flex items-start gap-3 md:gap-4 text-white text-base md:text-lg font-medium"><span class="text-emerald-400 mt-1 shrink-0">✓</span> Botão de Compra direta ou WhatsApp.</li>
+                        <li class="flex items-start gap-3 md:gap-4 text-white text-base md:text-lg font-medium"><span class="text-emerald-400 mt-1 shrink-0">✓</span> Sistema Viral: clientes trazem clientes.</li>
+                        <li class="flex items-start gap-3 md:gap-4 text-white text-base md:text-lg font-medium"><span class="text-emerald-400 mt-1 shrink-0">✓</span> Dashboards de conversão em tempo real.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 md:py-32 bg-slate-50 px-4 sm:px-6 relative overflow-hidden border-b border-slate-200">
+        <div class="max-w-7xl mx-auto relative z-10">
+             <div class="text-center mb-16 md:mb-24">
+                <span class="text-indigo-600 font-bold tracking-wider uppercase mb-3 block text-sm">Simples e Rápido</span>
+                <h2 class="text-3xl md:text-5xl font-black text-slate-900 mb-4 md:mb-6 tracking-tight">Em 3 passos sua loja está no ar.</h2>
+                <p class="text-slate-500 text-lg md:text-xl max-w-2xl mx-auto px-4">Sem precisar saber programar. Faça tudo pelo celular enquanto toma um café.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10 md:gap-12 relative">
+                <div class="hidden md:block absolute top-12 md:top-16 left-[20%] right-[20%] h-1 bg-indigo-100 -z-10 rounded-full overflow-hidden">
+                    <div class="w-full h-full bg-gradient-to-r from-indigo-200 to-indigo-100"></div>
+                </div>
+
+                <div class="text-center group relative">
+                    <div class="w-24 h-24 md:w-32 md:h-32 mx-auto bg-white border-4 border-indigo-50 rounded-[1.5rem] md:rounded-[2rem] flex items-center justify-center mb-6 md:mb-8 shadow-xl shadow-indigo-100/50 relative z-10">
+                        <span class="text-4xl md:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-br from-indigo-600 to-indigo-400">1</span>
+                    </div>
+                    <h3 class="text-xl md:text-2xl font-bold text-slate-900 mb-3">Crie sua Vitrine</h3>
+                    <p class="text-slate-600 text-base md:text-lg leading-relaxed px-2 md:px-4">Defina o nome da sua coleção, vincule seu WhatsApp e ative as funções de conversão.</p>
+                </div>
+
+                <div class="text-center group relative md:-mt-8">
+                    <div class="w-24 h-24 md:w-32 md:h-32 mx-auto bg-white border-4 border-indigo-50 rounded-[1.5rem] md:rounded-[2rem] flex items-center justify-center mb-6 md:mb-8 shadow-xl shadow-indigo-100/50 relative z-10">
+                        <span class="text-4xl md:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-br from-indigo-600 to-indigo-400">2</span>
+                    </div>
+                    <h3 class="text-xl md:text-2xl font-bold text-slate-900 mb-3">Adicione os Produtos</h3>
+                    <p class="text-slate-600 text-base md:text-lg leading-relaxed px-2 md:px-4">Faça o upload de fotos, insira o preço e coloque links diretos para checkout.</p>
+                </div>
+
+                <div class="text-center group relative">
+                    <div class="w-24 h-24 md:w-32 md:h-32 mx-auto bg-white border-4 border-indigo-50 rounded-[1.5rem] md:rounded-[2rem] flex items-center justify-center mb-6 md:mb-8 shadow-xl shadow-indigo-100/50 relative z-10">
+                        <span class="text-4xl md:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-br from-indigo-600 to-indigo-400">3</span>
+                    </div>
+                    <h3 class="text-xl md:text-2xl font-bold text-slate-900 mb-3">Venda no Automático</h3>
+                    <p class="text-slate-600 text-base md:text-lg leading-relaxed px-2 md:px-4">Copie seu link exclusivo, coloque na bio do Instagram e veja o painel de métricas trabalhar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 md:py-32 bg-white px-4 sm:px-6 relative">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 md:mb-24">
+                <span class="text-indigo-600 font-bold tracking-wider uppercase mb-3 block text-sm">Recursos Premium</span>
+                <h2 class="text-3xl md:text-5xl font-black text-slate-900 mb-4 md:mb-6 tracking-tight">Tudo que uma Loja Pro precisa.</h2>
+                <p class="text-slate-500 text-lg md:text-xl max-w-2xl mx-auto px-4">Sem taxas de plataforma escondidas, sem mensalidades abusivas.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 md:gap-12">
+                <div class="bg-slate-50 p-6 md:p-8 rounded-[1.5rem] md:rounded-[2rem] border border-slate-100 hover:border-indigo-200 transition-all duration-300 hover:shadow-xl hover:shadow-indigo-100/50">
+                    <div class="w-14 h-14 md:w-16 md:h-16 bg-indigo-100/80 rounded-2xl flex items-center justify-center mb-6 md:mb-8 shadow-sm">
+                        <i data-lucide="share-2" class="text-indigo-600 w-6 h-6 md:w-7 md:h-7"></i>
+                    </div>
+                    <h3 class="text-xl md:text-2xl font-bold text-slate-900 mb-3 md:mb-4">Sistema de Cupom Viral</h3>
+                    <p class="text-slate-600 leading-relaxed text-base md:text-lg">
+                        Nossa chave mestra. Seus próprios clientes compartilham sua vitrine em troca de descontos automáticos. O tráfego orgânico explode.
+                    </p>
+                </div>
+
+                <div class="bg-slate-50 p-6 md:p-8 rounded-[1.5rem] md:rounded-[2rem] border border-slate-100 hover:border-cyan-200 transition-all duration-300 hover:shadow-xl hover:shadow-cyan-100/50">
+                    <div class="w-14 h-14 md:w-16 md:h-16 bg-cyan-100/80 rounded-2xl flex items-center justify-center mb-6 md:mb-8 shadow-sm">
+                        <i data-lucide="zap" class="text-cyan-600 w-6 h-6 md:w-7 md:h-7"></i>
+                    </div>
+                    <h3 class="text-xl md:text-2xl font-bold text-slate-900 mb-3 md:mb-4">Links & Checkout Rápido</h3>
+                    <p class="text-slate-600 leading-relaxed text-base md:text-lg">
+                        Venda direto pelo WhatsApp com carrinho automatizado, ou coloque o link direto do Mercado Pago/Stripe para fechamento em 1 clique.
+                    </p>
+                </div>
+
+                <div class="bg-slate-50 p-6 md:p-8 rounded-[1.5rem] md:rounded-[2rem] border border-slate-100 hover:border-emerald-200 transition-all duration-300 hover:shadow-xl hover:shadow-emerald-100/50">
+                    <div class="w-14 h-14 md:w-16 md:h-16 bg-emerald-100/80 rounded-2xl flex items-center justify-center mb-6 md:mb-8 shadow-sm">
+                        <i data-lucide="trending-up" class="text-emerald-600 w-6 h-6 md:w-7 md:h-7"></i>
+                    </div>
+                    <h3 class="text-xl md:text-2xl font-bold text-slate-900 mb-3 md:mb-4">Métricas em Tempo Real</h3>
+                    <p class="text-slate-600 leading-relaxed text-base md:text-lg">
+                        Acompanhe exatamente quantos visitantes únicos entraram, quantos vieram de indicação e a taxa de conversão real da sua vitrine.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 md:py-32 bg-slate-50 px-4 sm:px-6 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 md:mb-24">
+                 <span class="text-indigo-600 font-bold tracking-wider uppercase mb-3 block text-sm">Prova Social</span>
+                <h2 class="text-3xl md:text-5xl font-black text-slate-900 mb-4 md:mb-6 tracking-tight">Quem já parou de perder tempo.</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 md:gap-8">
+                <div class="bg-white p-6 md:p-10 rounded-[1.5rem] md:rounded-[2.5rem] border border-slate-100 shadow-lg shadow-slate-100/50 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 md:w-32 md:h-32 bg-indigo-50 rounded-bl-[3rem] md:rounded-bl-[4rem] -z-10 opacity-50"></div>
+                    <div class="flex gap-1 mb-4 md:mb-6">
+                        <i data-lucide="star" class="w-4 h-4 md:w-5 md:h-5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 md:w-5 md:h-5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 md:w-5 md:h-5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 md:w-5 md:h-5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 md:w-5 md:h-5 text-amber-400 fill-amber-400"></i>
+                    </div>
+                    <p class="text-slate-700 mb-6 md:mb-8 italic text-base md:text-lg leading-relaxed">"A Vitrine Viral mudou o jogo da minha loja. Antes eu perdia horas respondendo preço no direct. Agora os clientes já chegam no WhatsApp com o pedido pronto."</p>
+                    <div class="flex items-center gap-3 md:gap-4 mt-auto">
+                        <div class="w-10 h-10 md:w-12 md:h-12 bg-gradient-to-br from-indigo-500 to-indigo-700 rounded-full flex items-center justify-center font-bold text-white text-sm md:text-base shadow-sm shrink-0">LR</div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-base md:text-lg">Loja de Roupas</h4>
+                            <p class="text-xs md:text-sm text-indigo-600 font-medium">Usuária PRO</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 md:p-10 rounded-[1.5rem] md:rounded-[2.5rem] border border-slate-100 shadow-lg shadow-slate-100/50 relative overflow-hidden md:-mt-4">
+                    <div class="absolute top-0 right-0 w-24 h-24 md:w-32 md:h-32 bg-pink-50 rounded-bl-[3rem] md:rounded-bl-[4rem] -z-10 opacity-50"></div>
+                    <div class="flex gap-1 mb-4 md:mb-6">
+                        <i data-lucide="star" class="w-4 h-4 md:w-5 md:h-5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 md:w-5 md:h-5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 md:w-5 md:h-5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 md:w-5 md:h-5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 md:w-5 md:h-5 text-amber-400 fill-amber-400"></i>
+                    </div>
+                    <p class="text-slate-700 mb-6 md:mb-8 italic text-base md:text-lg leading-relaxed">"O botão de pedir ajuda é absurdo! Minhas clientes começaram a compartilhar os produtos com as amigas pra opinar e meu tráfego orgânico simplesmente triplicou do nada."</p>
+                    <div class="flex items-center gap-3 md:gap-4 mt-auto">
+                        <div class="w-10 h-10 md:w-12 md:h-12 bg-gradient-to-br from-pink-500 to-pink-700 rounded-full flex items-center justify-center font-bold text-white text-sm md:text-base shadow-sm shrink-0">CM</div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-base md:text-lg">Cosméticos & Makes</h4>
+                            <p class="text-xs md:text-sm text-pink-600 font-medium">Usuária PRO</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 md:p-10 rounded-[1.5rem] md:rounded-[2.5rem] border border-slate-100 shadow-lg shadow-slate-100/50 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 md:w-32 md:h-32 bg-emerald-50 rounded-bl-[3rem] md:rounded-bl-[4rem] -z-10 opacity-50"></div>
+                    <div class="flex gap-1 mb-4 md:mb-6">
+                        <i data-lucide="star" class="w-4 h-4 md:w-5 md:h-5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 md:w-5 md:h-5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 md:w-5 md:h-5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 md:w-5 md:h-5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 md:w-5 md:h-5 text-amber-400 fill-amber-400"></i>
+                    </div>
+                    <p class="text-slate-700 mb-6 md:mb-8 italic text-base md:text-lg leading-relaxed">"Não pago mais taxas de 15% pra plataformas de terceiros. Coloquei o link direto do meu Mercado Pago na vitrine e o dinheiro cai inteiro na minha conta na mesma hora."</p>
+                    <div class="flex items-center gap-3 md:gap-4 mt-auto">
+                        <div class="w-10 h-10 md:w-12 md:h-12 bg-gradient-to-br from-emerald-500 to-emerald-700 rounded-full flex items-center justify-center font-bold text-white text-sm md:text-base shadow-sm shrink-0">ED</div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-base md:text-lg">Empreendedor Digital</h4>
+                            <p class="text-xs md:text-sm text-emerald-600 font-medium">Usuário PRO</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 md:py-32 bg-white px-4 sm:px-6">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-12 md:mb-20">
+                <h2 class="text-3xl md:text-5xl font-black text-slate-900 mb-4 tracking-tight">Dúvidas Frequentes</h2>
+                <p class="text-slate-500 text-lg md:text-xl">Tudo o que você precisa saber antes de começar.</p>
+            </div>
+
+            <div class="space-y-4">
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden">
+                    <button onclick="toggleFAQ(this)" class="w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none">
+                        <span class="font-bold text-base md:text-lg text-slate-900 flex items-center gap-3">
+                            <i data-lucide="help-circle" class="w-5 h-5 text-indigo-500 shrink-0"></i> 
+                            Preciso pagar taxa por venda?
+                        </span>
+                        <i data-lucide="chevron-down" class="chevron-icon w-5 h-5 text-slate-400 transition-transform duration-300 shrink-0"></i>
+                    </button>
+                    <div class="faq-content bg-white px-6">
+                        <p class="text-slate-600 text-sm md:text-base leading-relaxed pb-5 pl-8 border-t border-slate-100 pt-4">
+                            Zero taxas por venda da nossa parte. O sistema é seu. Você vende e recebe 100% do lucro direto no seu WhatsApp ou pelo seu processador de pagamento (Mercado Pago, Stripe, etc).
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden">
+                    <button onclick="toggleFAQ(this)" class="w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none">
+                        <span class="font-bold text-base md:text-lg text-slate-900 flex items-center gap-3">
+                            <i data-lucide="smartphone" class="w-5 h-5 text-indigo-500 shrink-0"></i> 
+                            Consigo criar pelo celular?
+                        </span>
+                        <i data-lucide="chevron-down" class="chevron-icon w-5 h-5 text-slate-400 transition-transform duration-300 shrink-0"></i>
+                    </button>
+                    <div class="faq-content bg-white px-6">
+                        <p class="text-slate-600 text-sm md:text-base leading-relaxed pb-5 pl-8 border-t border-slate-100 pt-4">
+                            100%. Toda a Dashboard da Vortek foi construída com foco mobile. Você pode tirar a foto do produto, cadastrar e acompanhar as métricas de onde estiver, na palma da mão.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden">
+                    <button onclick="toggleFAQ(this)" class="w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none">
+                        <span class="font-bold text-base md:text-lg text-slate-900 flex items-center gap-3">
+                            <i data-lucide="code" class="w-5 h-5 text-indigo-500 shrink-0"></i> 
+                            Preciso saber programar?
+                        </span>
+                        <i data-lucide="chevron-down" class="chevron-icon w-5 h-5 text-slate-400 transition-transform duration-300 shrink-0"></i>
+                    </button>
+                    <div class="faq-content bg-white px-6">
+                        <p class="text-slate-600 text-sm md:text-base leading-relaxed pb-5 pl-8 border-t border-slate-100 pt-4">
+                            Não. A interface é 100% visual e intuitiva. Basta preencher os dados, subir as fotos e apertar em salvar. Seu link é gerado automaticamente e pronto para uso.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 md:py-40 px-4 sm:px-6 text-center relative overflow-hidden bg-slate-900">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] md:w-[800px] md:h-[800px] bg-indigo-600/20 rounded-full blur-[100px] md:blur-[150px] -z-10 pointer-events-none"></div>
+        
+        <div class="max-w-4xl mx-auto relative z-10">
+            <div class="w-20 h-20 md:w-24 md:h-24 bg-gradient-to-tr from-indigo-500 to-cyan-400 mx-auto mb-8 md:mb-10 rounded-[1.5rem] md:rounded-[2rem] flex items-center justify-center shadow-2xl shadow-indigo-500/30 rotate-12 hover:rotate-0 transition-transform duration-500">
+                <i data-lucide="shield-check" class="w-10 h-10 md:w-12 md:h-12 text-white -rotate-12 group-hover:rotate-0 transition-transform"></i>
+            </div>
+            <h2 class="text-4xl sm:text-5xl md:text-7xl font-black text-white mb-6 md:mb-8 tracking-tight leading-tight">Pronto para <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-cyan-300">escalar suas vendas?</span></h2>
+            <p class="text-lg md:text-2xl text-slate-300 mb-10 md:mb-12 max-w-2xl mx-auto leading-relaxed px-4">
+                Libere o acesso à Vitrine Viral na sua Dashboard Vortek e crie seu primeiro catálogo profissional hoje mesmo.
+            </p>
+            
+            <div onclick="openLeadModal(event)" class="cursor-pointer group inline-flex items-center justify-center gap-3 bg-white text-slate-900 hover:text-indigo-700 px-8 py-4 md:px-12 md:py-6 w-full sm:w-auto rounded-xl md:rounded-2xl font-black text-lg md:text-xl transition-all duration-300 shadow-2xl hover:shadow-white/20 hover:-translate-y-1 md:hover:-translate-y-2">
+                Liberar Acesso Agora
+                <i data-lucide="arrow-right" class="w-5 h-5 md:w-6 md:h-6 transition-transform group-hover:translate-x-1"></i>
+            </div>
+            
+            <p class="text-slate-400 mt-6 text-xs md:text-sm font-medium">Pagamento único. Acesso vitalício.</p>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 border-t border-slate-800 py-10 md:py-12 text-center relative z-10">
+        <div class="flex items-center justify-center gap-2 mb-4 opacity-50 grayscale hover:grayscale-0 transition-all cursor-default">
+            <div class="w-6 h-6 md:w-8 md:h-8 bg-indigo-600 rounded flex items-center justify-center">
+                <i data-lucide="shopping-bag" class="text-white w-3 h-3 md:w-4 md:h-4"></i>
+            </div>
+            <span class="font-black text-base md:text-lg text-white">VORTEK.</span>
+        </div>
+        <p class="text-slate-500 text-xs md:text-sm font-medium">© 2026 Vortek App. Todos os direitos reservados.</p>
+    </footer>
+
+    <div id="leadModal" class="fixed inset-0 bg-slate-900/80 backdrop-blur-sm z-[100] hidden items-center justify-center p-4">
+        <div class="modal-box bg-white w-full max-w-md rounded-[2rem] p-8 shadow-2xl relative overflow-hidden">
+            <div class="absolute -top-20 -right-20 w-40 h-40 bg-indigo-500/20 rounded-full blur-[40px] pointer-events-none"></div>
+            
+            <button onclick="closeLeadModal()" class="absolute top-6 right-6 text-slate-400 hover:text-slate-900 transition-colors">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+
+            <div class="mb-8 relative z-10">
+                <div class="w-12 h-12 bg-indigo-100 rounded-2xl flex items-center justify-center mb-4">
+                    <i data-lucide="zap" class="text-indigo-600 w-6 h-6"></i>
+                </div>
+                <h3 class="text-2xl font-black text-slate-900 mb-2">Quase lá!</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">
+                    Preencha seus dados para vincularmos sua licença. Vamos te chamar no WhatsApp em seguida.
+                </p>
+            </div>
+
+            <form id="leadForm" class="space-y-4 relative z-10">
+                <div>
+                    <label class="block text-xs font-bold text-slate-500 mb-1 ml-1 uppercase">Seu Nome</label>
+                    <input type="text" id="leadNome" required placeholder="Ex: João Silva" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500 transition-all">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-500 mb-1 ml-1 uppercase">E-mail</label>
+                    <input type="email" id="leadEmail" required placeholder="Ex: joao@email.com" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500 transition-all">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-500 mb-1 ml-1 uppercase">WhatsApp</label>
+                    <input type="tel" id="leadWhatsapp" required placeholder="Ex: 11 99999-9999" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500 transition-all">
+                </div>
+                
+                <button type="submit" id="btn-final-enviar" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl py-4 font-bold text-base transition-all shadow-lg shadow-indigo-600/20 hover:-translate-y-0.5 mt-2 flex justify-center items-center gap-2">
+                    <span>Garantir Acesso e Falar no Zap</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </button>
+                <p class="text-center text-xs text-slate-400 mt-4 flex items-center justify-center gap-1">
+                    <i data-lucide="lock" class="w-3 h-3"></i> Seus dados estão 100% seguros.
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        function toggleFAQ(button) {
+            const content = button.nextElementSibling;
+            const icon = button.querySelector('.chevron-icon');
+            const isOpen = content.classList.contains('open');
+
+            document.querySelectorAll('.faq-content').forEach(el => {
+                el.style.maxHeight = '0px';
+                el.classList.remove('open');
+            });
+            document.querySelectorAll('.chevron-icon').forEach(el => {
+                el.style.transform = 'rotate(0deg)';
+            });
+
+            if (!isOpen) {
+                content.classList.add('open');
+                content.style.maxHeight = content.scrollHeight + "px";
+                icon.style.transform = 'rotate(180deg)';
+            }
+        }
+
+        const leadModal = document.getElementById('leadModal');
+        
+        function openLeadModal(e) {
+            if(e) { e.preventDefault(); e.stopPropagation(); }
+            leadModal.classList.remove('hidden');
+            leadModal.classList.add('flex');
+            setTimeout(() => leadModal.classList.add('active-modal'), 10);
+        }
+
+        function closeLeadModal() {
+            leadModal.classList.remove('active-modal');
+            setTimeout(() => {
+                leadModal.classList.add('hidden');
+                leadModal.classList.remove('flex');
+            }, 300);
+        }
+
+        document.getElementById('leadForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const btn = document.getElementById('btn-final-enviar');
+            const originalContent = btn.innerHTML;
+            btn.innerHTML = '<svg class="animate-spin h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg> Processando...';
+            btn.disabled = true;
+
+            const nome = document.getElementById('leadNome').value;
+            const email = document.getElementById('leadEmail').value;
+            const whatsapp = document.getElementById('leadWhatsapp').value;
+
+            // ===== INTEGRAÇÃO CLOUDFLARE WORKER =====
+            try {
+                // Certifique-se de colar seu ID de dono na linha abaixo, entre as aspas duplas
+                await fetch('https://api-vortek-leads.gustavonv.workers.dev', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        dono_id: "b4ed8c86-97fc-4295-a18f-41697f2f6801", // Seu UUID do Supabase
+                        nome: nome,
+                        email: email,
+                        whatsapp: whatsapp,
+                        origem: 'Landing Page Vitrine Viral'
+                    })
+                });
+            } catch (err) {
+                console.error("Erro ao salvar lead, redirecionando mesmo assim.", err);
+            }
+
+            setTimeout(() => {
+                const text = `Olá, meu nome é ${nome}. Gostaria de liberar meu acesso à Vitrine Viral!`;
+                const zapLink = `https://wa.me/5574999008507?text=${encodeURIComponent(text)}`;
+                
+                window.location.href = zapLink;
+
+                setTimeout(() => {
+                    btn.innerHTML = originalContent;
+                    btn.disabled = false;
+                    closeLeadModal();
+                    document.getElementById('leadForm').reset();
+                }, 1000);
+            }, 800); 
+        });
+    </script>
+</body>
+</html>
